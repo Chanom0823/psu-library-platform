@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: psu-postgres-container
+    environment:
+      POSTGRES_USER: chanomkaw
+      POSTGRES_PASSWORD: Kk230846@
+      POSTGRES_DB: library_platform
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data_new:/var/lib/postgresql/data
+    restart: always
+
+volumes:
+  pg_data_new:
